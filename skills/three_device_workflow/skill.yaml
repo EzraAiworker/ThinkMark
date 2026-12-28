@@ -1,0 +1,5 @@
+name: "three_device_workflow"
+title: "Three-Device Workflow"
+description: "Coordinate work across the user's Mac, iPhone and Android phone with fixed device roles, permission boundaries and a survey-plan-confirm-verify rhythm."
+category: "Work and knowledge"
+include_in_prompt: true

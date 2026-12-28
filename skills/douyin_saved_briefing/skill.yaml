@@ -1,0 +1,5 @@
+name: "douyin_saved_briefing"
+title: "Douyin Saved-Content Briefing"
+description: "Read the Douyin content the user saved to themselves, merge it into a few big categories, and brief the high-quality items with what they cover and why they matter."
+category: "Media"
+include_in_prompt: true

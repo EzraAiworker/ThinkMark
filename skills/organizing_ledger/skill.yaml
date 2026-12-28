@@ -1,0 +1,5 @@
+name: "organizing_ledger"
+title: "Organizing Ledger"
+description: "Record every completed organizing job with dates and verified counts in the user's ledger space, mark unfinished work honestly, and keep optional next steps ready."
+category: "Work and knowledge"
+include_in_prompt: true
